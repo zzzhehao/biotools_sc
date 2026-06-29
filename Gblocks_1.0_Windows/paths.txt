@@ -1,0 +1,4 @@
+more_alignments/cox2.fasta
+more_alignments/cytb.fasta
+more_alignments/nad3.fasta
+more_alignments/nad5.fasta
